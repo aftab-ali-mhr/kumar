@@ -1,0 +1,63 @@
+.button{
+    margin: 10px;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+}
+.more{
+    margin: 30px;
+}
+.text{
+    margin: 30px;
+}
+.Star{
+    display: flex;
+    background-color: burlywood;
+}
+.logo{
+    justify-content: space-evenly;
+    display: flex;
+}
+.R{
+    justify-content: space-evenly;
+
+}
+.back{
+    display: flex;
+    justify-content: space-evenly;
+    color: aliceblue;
+    background-color: royalblue ;
+}
+.st{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 30px;
+}
+.Saylani{
+    display: flex;
+    justify-content: space-evenly;
+}
+.E-Mail{
+    width: 400px;
+    height: 40px;
+    text-align: center;
+    
+}
+.subs{
+    width: 400px;
+    height:40px ;
+    background-color: aliceblue;
+    color: black;
+}
+.footer{
+    display: flex;
+    justify-content: space-evenly;
+    background-color:tan;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+}
+SA{
+    margin: 500px;
+}
+
